@@ -59,7 +59,7 @@ We should also bear in mind that such events will be available after a certain b
 
 - [ ] handleTransfer
  - [ ] neokigdomTokenBalance of address `from`, via `neokingdomTokenContract.balanceOf(from)`
- - [ ] votingPower of address `from`, via `votingContract.getVotingPower(userAddress)`
+ - [ ] votingPower of address `from`, via `votingContract.getVotingPower(from)`
  - [ ] governanceWithdrawableTempBalance of address `from`, via `internalMarketContract.withdrawableBalanceOf(from)`
  - [ ] governanceOfferedTempBalance of address `from`, via `internalMarketContract.offeredBalanceOf(from)`
  - [ ] governanceBalance of address `from`, via `governanceTokenContract.balanceOf(from)`
