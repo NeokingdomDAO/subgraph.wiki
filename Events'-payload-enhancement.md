@@ -55,7 +55,7 @@ We should also bear in mind that such events will be available after a certain b
   - [ ] shareholderRegistryBalance of address `to` from shareholderRegistryContract
   - [ ] totalVotingPower from votingContract
 
-# NEOKINGDOM TOKEN EVENTS 
+### NEOKINGDOM TOKEN EVENTS 
 
 - [ ] handleTransfer
  - [ ] neokigdomTokenBalance of address `from`, via `neokingdomTokenContract.balanceOf(from)`
@@ -65,3 +65,29 @@ We should also bear in mind that such events will be available after a certain b
  - [ ] governanceBalance of address `from`, via `governanceTokenContract.balanceOf(from)`
  - [ ] governanceVestingBalance of address `from`, via `governanceTokenContract.vestingBalanceOf(from)`
  - [ ] and all ^ also of address `to` 
+
+### INTERNAL MARKET EVENTS 
+
+- [x] handleOfferCreated (no contracts deps)
+
+- [ ] handleOfferMatched
+  - [ ] neokigdomTokenBalance of address `offer.from`, via `neokingdomTokenContract.balanceOf(offer.from)`
+  - [ ] votingPower of address `offer.from`, via `votingContract.getVotingPower(offer.from)`
+  - [ ] governanceWithdrawableTempBalance of address `offer.from`, via `internalMarketContract.withdrawableBalanceOf(offer.from)`
+  - [ ] governanceOfferedTempBalance of address `offer.from`, via `internalMarketContract.offeredBalanceOf(offer.from)`
+  - [ ] governanceBalance of address `offer.from`, via `governanceTokenContract.balanceOf(offer.from)`
+  - [ ] governanceVestingBalance of address `offer.from`, via `governanceTokenContract.vestingBalanceOf(offer.from)`
+
+### GOVERNANCE TOKEN EVENTS
+
+- [x] handleVestingSet (no contract deps)
+
+- [ ] handleTransfer
+  - [ ] neokigdomTokenBalance of address `from`, via `neokingdomTokenContract.balanceOf(from)`
+  - [ ] votingPower of address `from`, via `votingContract.getVotingPower(from)`
+  - [ ] governanceWithdrawableTempBalance of address `from`, via `internalMarketContract.withdrawableBalanceOf(from)`
+  - [ ] governanceOfferedTempBalance of address `from`, via `internalMarketContract.offeredBalanceOf(from)`
+  - [ ] governanceBalance of address `from`, via `governanceTokenContract.balanceOf(from)`
+  - [ ] governanceVestingBalance of address `from`, via `governanceTokenContract.vestingBalanceOf(from)`
+  - [ ] and all ^ also of address `to` 
+  - [ ] totalVotingPower, via `votingContract.getTotalVotingPower()`
